@@ -1,3 +1,4 @@
+import { mapLimit } from "./async.mjs";
 import { unique } from "./format.mjs";
 
 const lower = (value) => String(value ?? "").toLowerCase();
@@ -56,6 +57,41 @@ export const selectProjects = (repos, settings, username) => {
 };
 
 export const stackOf = (project) => unique([project.language, ...project.topics]).join(" • ");
+
+// A project homepage is only worth linking when the deployment behind it
+// still answers. 2xx/3xx keeps the link; 4xx/5xx drops it. A network error
+// keeps the link (fail open) so a transient outage never strips a live badge.
+// HEAD is tried first because it is cheap; servers that reject HEAD (405/501)
+// fall back to GET.
+export const checkHomepage = async (url, fetchFn = fetch) => {
+  if (!url) return true;
+  const probe = (method) =>
+    fetchFn(url, { method, redirect: "follow", signal: AbortSignal.timeout(8000) }).then(
+      (response) => response.status,
+    );
+  try {
+    const head = await probe("HEAD");
+    if (head === 405 || head === 501) {
+      const get = await probe("GET");
+      return get >= 200 && get < 400;
+    }
+    return head >= 200 && head < 400;
+  } catch {
+    try {
+      const get = await probe("GET");
+      return get >= 200 && get < 400;
+    } catch {
+      return true;
+    }
+  }
+};
+
+export const verifyHomepages = async (projects, fetchFn = fetch) =>
+  mapLimit(projects, 3, async (project) => {
+    if (!project.homepage) return project;
+    const alive = await checkHomepage(project.homepage, fetchFn);
+    return alive ? project : { ...project, homepage: "" };
+  });
 
 export const fromFallback = (entries) =>
   entries.map((entry) => ({
