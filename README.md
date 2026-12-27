@@ -6,7 +6,7 @@
   <a href="https://github.com/raihan-rifat007?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/raihan-rifat007?style=flat-square&logo=github&label=followers&color=0d47a1"></a>
   <img alt="Status" src="https://img.shields.io/badge/Status-Actively_coding-2ea043?style=flat-square">
   <img alt="Location" src="https://img.shields.io/badge/Based_in-Naogaon%2C_Bangladesh-0d47a1?style=flat-square">
-  <a href="https://dev-raihan.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-dev--raihan.vercel.app-181717?style=flat-square&logo=vercel&logoColor=white"></a>
+  <a href="https://raihan.is-a.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-raihan.is--a.dev-181717?style=flat-square&logo=vercel&logoColor=white"></a>
 </p>
 
 ## About
@@ -53,10 +53,10 @@ I design and build full-stack applications with a growing focus on AI. I care ab
 
 | Project | Description | Stack | ★ | Links |
 | :-- | :-- | :-- | --: | :-- |
-| **[Streamverse](https://github.com/raihan-rifat007/Streamverse)** | IPTV streaming platform with channel lists, player UI, and playlist auto-update support. | TypeScript • iptv • m3u • nodejs | 0 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/Streamverse) [![Live](https://img.shields.io/badge/Live-0d47a1?style=flat-square&logo=vercel&logoColor=white)](https://streamverse7.vercel.app/) |
+| **[Streamverse](https://github.com/raihan-rifat007/Streamverse)** | IPTV streaming platform with channel lists, player UI, and playlist auto-update support. | TypeScript • iptv • m3u • nodejs | 0 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/Streamverse) |
 | **[MusifyBot](https://github.com/raihan-rifat007/MusifyBot)** | Telegram music bot for search, play, and download workflows with clean command UX. | JavaScript • bot • download • music | 1 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/MusifyBot) [![Live](https://img.shields.io/badge/Live-0d47a1?style=flat-square&logo=vercel&logoColor=white)](https://musifybott.onrender.com) |
-| **[PinterestDownloader](https://github.com/raihan-rifat007/PinterestDownloader)** | Pinterest media downloader focused on reliable image and video fetch pipelines. | HTML • api • downloader • images | 1 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/PinterestDownloader) [![Live](https://img.shields.io/badge/Live-0d47a1?style=flat-square&logo=vercel&logoColor=white)](https://pinterestdownloaderr.vercel.app) |
-| **[VideoDownloader](https://github.com/raihan-rifat007/VideoDownloader)** | General video downloader API across common platforms with structured JSON responses. | HTML • api • downloader • media | 1 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/VideoDownloader) [![Live](https://img.shields.io/badge/Live-0d47a1?style=flat-square&logo=vercel&logoColor=white)](https://videodownloader0.onrender.com) |
+| **[PinterestDownloader](https://github.com/raihan-rifat007/PinterestDownloader)** | Pinterest media downloader focused on reliable image and video fetch pipelines. | HTML • api • downloader • images | 1 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/PinterestDownloader) |
+| **[VideoDownloader](https://github.com/raihan-rifat007/VideoDownloader)** | General video downloader API across common platforms with structured JSON responses. | HTML • api • downloader • media | 1 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/VideoDownloader) |
 | **[YouTubeMusicAPI](https://github.com/raihan-rifat007/YouTubeMusicAPI)** | YouTube Music search and track metadata API for bots, clients, and automation. | HTML • api • metadata • music | 0 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/YouTubeMusicAPI) [![Live](https://img.shields.io/badge/Live-0d47a1?style=flat-square&logo=vercel&logoColor=white)](https://youtubeapi-by.raihan07.deno.net) |
 | **[PinterestScraper](https://github.com/raihan-rifat007/PinterestScraper)** | Pinterest scraping service for pins, boards, and image extraction with deploy-ready confi… | Python • api • boards • images | 0 | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raihan-rifat007/PinterestScraper) |
 
@@ -91,12 +91,7 @@ I design and build full-stack applications with a growing focus on AI. I care ab
 
 ## Recent activity
 
-- ⭐ Starred [NihilDigit/piko](https://github.com/NihilDigit/piko) · `2026-11-24`
-- ⭐ Starred [kalanakt/All-Url-Uploader](https://github.com/kalanakt/All-Url-Uploader) · `2026-11-24`
-- ⭐ Starred [suitenumerique/drive](https://github.com/suitenumerique/drive) · `2026-11-24`
-- ⭐ Starred [ahamlabs/aioredgif](https://github.com/ahamlabs/aioredgif) · `2026-11-23`
-- ⭐ Starred [WoodpeckerAgora/google-gemini-pro-api-free-requests](https://github.com/WoodpeckerAgora/google-gemini-pro-api-free-requests) · `2026-11-23`
-- ⭐ Starred [fsferdows/Jarvis](https://github.com/fsferdows/Jarvis) · `2026-11-22`
+_Recent public activity will show up here._
 
 <details>
 <summary><b>Journey</b></summary>
@@ -117,7 +112,7 @@ I design and build full-stack applications with a growing focus on AI. I care ab
 
 <p align="center">
   <a href="mailto:raihanrifat0xdev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://dev-raihan.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0d47a1?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://raihan.is-a.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0d47a1?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/raihan-rifat007"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://twitter.com/raihan_rifat007"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
   <a href="https://www.instagram.com/raihan_rifat007"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>

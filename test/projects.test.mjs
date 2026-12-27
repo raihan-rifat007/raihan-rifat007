@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { normalizeHomepage, selectProjects, stackOf } from "../scripts/lib/projects.mjs";
+import { checkHomepage, normalizeHomepage, selectProjects, stackOf, verifyHomepages } from "../scripts/lib/projects.mjs";
 import { repo } from "./helpers.mjs";
 
 const settings = {
@@ -65,4 +65,31 @@ test("normalizeHomepage adds a protocol and ignores blanks", () => {
   assert.equal(normalizeHomepage("http://a.dev"), "http://a.dev");
   assert.equal(normalizeHomepage("  "), "");
   assert.equal(normalizeHomepage(null), "");
+});
+
+test("checkHomepage keeps 2xx/3xx, drops 4xx/5xx, and fails open on network errors", async () => {
+  const stub = (status) => async () => ({ status });
+  assert.equal(await checkHomepage("https://ok.dev", stub(200)), true);
+  assert.equal(await checkHomepage("https://moved.dev", stub(301)), true);
+  assert.equal(await checkHomepage("https://gone.dev", stub(404)), false);
+  assert.equal(await checkHomepage("https://down.dev", stub(500)), false);
+  assert.equal(await checkHomepage("https://flaky.dev", async () => { throw new Error("ECONNRESET"); }), true);
+});
+
+test("checkHomepage falls back to GET when HEAD is rejected", async () => {
+  const fetchFn = async (_url, { method }) => ({ status: method === "HEAD" ? 405 : 200 });
+  assert.equal(await checkHomepage("https://no-head.dev", fetchFn), true);
+});
+
+test("verifyHomepages drops the homepage of dead deployments only", async () => {
+  const fetchFn = async (url) => ({ status: url.includes("dead") ? 404 : 200 });
+  const projects = [
+    { name: "live", homepage: "https://live.dev" },
+    { name: "dead", homepage: "https://dead.dev" },
+    { name: "nolink", homepage: "" },
+  ];
+  const [live, dead, nolink] = await verifyHomepages(projects, fetchFn);
+  assert.equal(live.homepage, "https://live.dev");
+  assert.equal(dead.homepage, "");
+  assert.equal(nolink.homepage, "");
 });

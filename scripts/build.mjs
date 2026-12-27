@@ -12,7 +12,7 @@ import {
   fetchRepos,
   fetchUser,
 } from "./lib/github.mjs";
-import { fromFallback, selectProjects } from "./lib/projects.mjs";
+import { fromFallback, selectProjects, verifyHomepages } from "./lib/projects.mjs";
 import { TOKENS, buildValues, fillTemplate } from "./lib/render.mjs";
 import { aggregateLanguages, fallbackLanguageBytes, summarizeProfile } from "./lib/stats.mjs";
 import { renderCards } from "./lib/svg.mjs";
@@ -53,7 +53,7 @@ const collectOnline = async (config, client) => {
 
   return {
     summary: summarizeProfile(user, repos),
-    projects: selectProjects(repos, config.projects, config.username),
+    projects: await verifyHomepages(selectProjects(repos, config.projects, config.username)),
     languages: aggregateLanguages(languageMaps, config.languages.top),
     events: summarizeEvents(events, { exclude: [`${config.username}/${config.username}`], max: config.activity.max }),
     calendar,
